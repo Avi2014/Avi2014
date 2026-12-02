@@ -42,8 +42,8 @@ I am a final-year Computer Science student with a strong foundation in Data Stru
 ### 📊 Competitive Programming & Achievements
 
 *   **CodeChef:** 3⭐ (Peak: 1636)
-*   **LeetCode:** Peak: 1822 | Solved 800+ DSA and SQL problems
-*   **CodeForces:** Pupil (1242) | Global Rank 2848 in Round 1029
+*   **LeetCode:** Peak: 1831 | Solved 900+ DSA and SQL problems
+*   **CodeForces:** Pupil (1274) | Global Rank 2848 in Round 1029
 *   **Adobe Hackathon:** Ranked among the Top 200 teams nationally
 *   **Internship:** Software Development Intern at VLED Lab, IIT Ropar
 
